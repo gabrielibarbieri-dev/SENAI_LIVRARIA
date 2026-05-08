@@ -10,15 +10,7 @@ class Livro
     private $quantidade;
     private $statusLivro;
 
-    // Métodos Get e Set
-    public function getId() 
-    {
-        return $this->id;
-    }
-    public function setId($id)
-    {
-        $this->id = $id !== null ? (int)$id : null;
-    }
+    
 
     public function getTitulo()
     {
